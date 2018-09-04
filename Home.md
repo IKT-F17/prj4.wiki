@@ -1,1 +1,1 @@
-# Velkommen til IKT 4. semester projekt gruppe 7 wiki side.
+# Velkommen til IKT 4. semester projekt gruppe 7's wiki side
