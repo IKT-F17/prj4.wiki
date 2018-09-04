@@ -5,7 +5,7 @@
 [navn her](url her)
 
 **Internal Link:**
-[Samarbejdsaftale](samarbejdsaftale)
+[Samarbejdsaftale](https://github.com/IKT-F17/prj4/wiki/samarbejdsaftale)
 
 **External Link:**
 [google.com](http://google.com)
