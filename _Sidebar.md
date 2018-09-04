@@ -13,4 +13,4 @@
 **Help**
 
 * [Wiki Help](https://github.com/IKT-F17/prj4/wiki/Wiki-Help)
-* [Wiki Cheatsheet (external link)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Wiki Cheatsheet (ext. link)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
