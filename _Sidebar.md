@@ -2,13 +2,13 @@
 
 * [Home](https://github.com/IKT-F17/prj4/wiki)
 
-**Vigtige Dokumenter**
-
-* [Samarbejdsaftale](https://github.com/IKT-F17/prj4/wiki/Samarbejdsaftale)
-
 **Proces**
 
 * [Ideudvikling af spil](https://github.com/IKT-F17/prj4/wiki/Ideudvikling-af-spil)
+
+**Vigtige Dokumenter**
+
+* [Samarbejdsaftale](https://github.com/IKT-F17/prj4/wiki/Samarbejdsaftale)
 
 **Help**
 
