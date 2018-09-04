@@ -1,0 +1,1 @@
+Smid links til samarbejdsaftale eksempler her, gerne gode samarbejdsaftaler fra tidligere semestre.
