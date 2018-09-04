@@ -35,3 +35,5 @@
 I forlængelse af de andre spørgsmål, hvad/hvor meget skal der til for at have 'proof of concept' - hvad/hvor meget er 'nice to have'
 Login info. Foreslået bare et navn og en kode. skal koden krypteres (databasevalg m.v.)
 high score. skal man kunne se andres?
+
+Issue [#1](https://github.com/IKT-F17/prj4/issues/1)
